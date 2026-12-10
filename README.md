@@ -16,7 +16,7 @@ M.S. Computer Science, Northwestern Polytechnical University (NPU)
 
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
-| [research-skills](https://github.com/hassan-wajid/research-skills) | CLI-backed Agent Skills (`dialectica`, `repro-audit`, `lit-matrix`) for Codex, Antigravity (`agy`), Claude Code, Kimi Code, and Cursor | Multi-agent manifests · CLI tools |
+| [research-skills](https://github.com/hassan-wajid/research-skills) | CLI-backed Agent Skills (`dialectica-research-critic`, `ml-repro-audit`, `lit-review-matrix`) for Codex, Antigravity (`agy`), Claude Code, Kimi Code, and Cursor | Multi-agent manifests · CLI tools |
 | [Deep-Generative-Wheel-Design](https://github.com/hassan-wajid/Deep-Generative-Wheel-Design) | PyTorch BEGAN + topology-augmented generative wheel design pipeline and mode-collapse diagnostics | PyTorch · Real training logs |
 | [Image-Seeded-Topology-Optimisation](https://github.com/hassan-wajid/Image-Seeded-Topology-Optimisation) | MATLAB & Python 2D SIMP solvers seeded from binary wheel geometries with automatic volume fraction | MATLAB · Python/SciPy |
 | [Bank-Assist](https://github.com/hassan-wajid/Bank-Assist) | Channel-agnostic FastAPI retail banking RAG engine with hybrid dense/BM25 retrieval, PII guardrails, and escalation | FastAPI · 8 unit tests |
