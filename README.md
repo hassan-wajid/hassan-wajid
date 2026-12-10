@@ -1,7 +1,7 @@
 ### Wajid Hassan Moosa
 
 M.S. Computer Science, Northwestern Polytechnical University (NPU)  
-[Google Scholar](https://scholar.google.com/citations?user=dHcVeS4AAAAJ&hl=en) · [Kaggle](https://www.kaggle.com/wajidhassanmoosa) · [Email](mailto:whmoosa@gmail.com)
+[Website](https://hassan-wajid.github.io) · [Google Scholar](https://scholar.google.com/citations?user=dHcVeS4AAAAJ&hl=en) · [Kaggle](https://www.kaggle.com/wajidhassanmoosa) · [Email](mailto:whmoosa@gmail.com)
 
 ---
 
